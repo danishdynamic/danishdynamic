@@ -55,6 +55,8 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
 </div>
 
 <hr />
@@ -114,18 +116,20 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>4. <a href="https://github.com/danishdynamic/ogc-mcp-bridge">OGC API to MCP Bridge 🌐</a></h3>
-      <p><i>Model Context Protocol (MCP) integration layer exposing geospatial processing to LLMs.</i></p>
+      <h3>4. <a href="https://github.com/danishdynamic/f1-telemetry-platform">F1 Telemetry Platform 🏎️</a></h3>
+      <p><i>Formula 1 telemetry data engineering and analytics platform for race and lap insights.</i></p>
       <hr />
       <ul>
-        <li>Connected OGC API geospatial web services directly to tool calling agents via MCP.</li>
-        <li>Standardized protocol communication layers across autonomous AI tools.</li>
+        <li>Orchestrated scheduled ingestion and batch transformations with <b>Apache Airflow</b> and <b>PySpark</b> into <b>PostgreSQL</b>.</li>
+        <li>Served telemetry and session analytics via <b>FastAPI</b> to an interactive <b>React</b> dashboard.</li>
       </ul>
       <br />
       <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/MCP-Purple?style=flat-square" />
-        <img src="https://img.shields.io/badge/REST_APIs-Blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=Apache%20Airflow&logoColor=white" />
+        <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
       </p>
     </td>
   </tr>
